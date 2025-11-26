@@ -1,0 +1,102 @@
+2025-11-26T00:48:46.637+01:00  INFO 5168 --- [TP15] [main] com.example.TP15.Tp15Application         : Starting Tp15Application using Java 17.0.12 with PID 5168 (C:\Users\hp\IdeaProjects\Jakarta\TP15\target\classes started by Mohamed in C:\Users\hp\IdeaProjects\Jakarta\TP15)
+2025-11-26T00:48:46.653+01:00  INFO 5168 --- [TP15] [main] com.example.TP15.Tp15Application         : No active profile set, falling back to 1 default profile: "default"
+2025-11-26T00:48:48.543+01:00  INFO 5168 --- [TP15] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-26T00:48:48.561+01:00  INFO 5168 --- [TP15] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-26T00:48:48.561+01:00  INFO 5168 --- [TP15] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-26T00:48:48.639+01:00  INFO 5168 --- [TP15] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1839 ms
+2025-11-26T00:48:50.242+01:00  INFO 5168 --- [TP15] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2025-11-26T00:48:50.355+01:00  WARN 5168 --- [TP15] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-11-26T00:48:50.384+01:00  INFO 5168 --- [TP15] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-11-26T00:48:50.411+01:00 ERROR 5168 --- [TP15] [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+2025-11-26T00:49:25.493+01:00  INFO 14248 --- [TP15] [main] com.example.TP15.Tp15Application         : Starting Tp15Application using Java 17.0.12 with PID 14248 (C:\Users\hp\IdeaProjects\Jakarta\TP15\target\classes started by Mohamed in C:\Users\hp\IdeaProjects\Jakarta\TP15)
+2025-11-26T00:49:25.497+01:00  INFO 14248 --- [TP15] [main] com.example.TP15.Tp15Application         : No active profile set, falling back to 1 default profile: "default"
+2025-11-26T00:49:27.318+01:00  INFO 14248 --- [TP15] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-26T00:49:27.332+01:00  INFO 14248 --- [TP15] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-26T00:49:27.333+01:00  INFO 14248 --- [TP15] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-26T00:49:27.396+01:00  INFO 14248 --- [TP15] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1784 ms
+2025-11-26T00:49:28.275+01:00  INFO 14248 --- [TP15] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2025-11-26T00:49:28.369+01:00  INFO 14248 --- [TP15] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-26T00:49:28.379+01:00  INFO 14248 --- [TP15] [main] com.example.TP15.Tp15Application         : Started Tp15Application in 3.771 seconds (process running for 4.419)
+2025-11-26T00:50:23.908+01:00  INFO 14248 --- [TP15] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-26T00:50:24.164+01:00  INFO 14248 --- [TP15] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-26T00:50:31.904+01:00  INFO 1844 --- [TP15] [main] com.example.TP15.Tp15Application         : Starting Tp15Application using Java 17.0.12 with PID 1844 (C:\Users\hp\IdeaProjects\Jakarta\TP15\target\classes started by Mohamed in C:\Users\hp\IdeaProjects\Jakarta\TP15)
+2025-11-26T00:50:31.911+01:00  INFO 1844 --- [TP15] [main] com.example.TP15.Tp15Application         : No active profile set, falling back to 1 default profile: "default"
+2025-11-26T00:50:33.083+01:00  INFO 1844 --- [TP15] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-26T00:50:33.097+01:00  INFO 1844 --- [TP15] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-26T00:50:33.098+01:00  INFO 1844 --- [TP15] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-26T00:50:33.149+01:00  INFO 1844 --- [TP15] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1181 ms
+2025-11-26T00:50:33.721+01:00  INFO 1844 --- [TP15] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2025-11-26T00:50:33.795+01:00  INFO 1844 --- [TP15] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-26T00:50:33.804+01:00  INFO 1844 --- [TP15] [main] com.example.TP15.Tp15Application         : Started Tp15Application in 2.381 seconds (process running for 2.772)
+2025-11-26T00:50:45.253+01:00  INFO 1844 --- [TP15] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-26T00:50:45.253+01:00  INFO 1844 --- [TP15] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-26T00:50:45.255+01:00  INFO 1844 --- [TP15] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-11-26T00:50:45.288+01:00  INFO 1844 --- [TP15] [http-nio-8080-exec-1] com.example.TP15.service.DemoService     : Démarrage du traitement des données
+2025-11-26T00:50:45.790+01:00  INFO 1844 --- [TP15] [http-nio-8080-exec-1] com.example.TP15.service.DemoService     : Traitement terminé avec succès
+2025-11-26T00:52:05.712+01:00  INFO 1844 --- [TP15] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-26T00:52:05.968+01:00  INFO 1844 --- [TP15] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-26T00:53:43.101+01:00  INFO 2792 --- [TP15] [main] com.example.TP15.Tp15Application         : Starting Tp15Application using Java 17.0.12 with PID 2792 (C:\Users\hp\IdeaProjects\Jakarta\TP15\target\classes started by Mohamed in C:\Users\hp\IdeaProjects\Jakarta\TP15)
+2025-11-26T00:53:43.101+01:00  INFO 2792 --- [TP15] [main] com.example.TP15.Tp15Application         : No active profile set, falling back to 1 default profile: "default"
+2025-11-26T00:53:44.187+01:00  INFO 2792 --- [TP15] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-26T00:53:44.202+01:00  INFO 2792 --- [TP15] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-26T00:53:44.202+01:00  INFO 2792 --- [TP15] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-26T00:53:44.249+01:00  INFO 2792 --- [TP15] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1087 ms
+2025-11-26T00:53:44.843+01:00  INFO 2792 --- [TP15] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2025-11-26T00:53:44.921+01:00  INFO 2792 --- [TP15] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-26T00:53:44.931+01:00  INFO 2792 --- [TP15] [main] com.example.TP15.Tp15Application         : Started Tp15Application in 2.315 seconds (process running for 2.722)
+2025-11-26T00:53:58.593+01:00  INFO 2792 --- [TP15] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-26T00:53:58.593+01:00  INFO 2792 --- [TP15] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-26T00:53:58.593+01:00  INFO 2792 --- [TP15] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-11-26T00:55:06.841+01:00  INFO 2792 --- [TP15] [http-nio-8080-exec-4] com.example.TP15.service.DemoService     : Démarrage du traitement des données
+2025-11-26T00:55:07.344+01:00  INFO 2792 --- [TP15] [http-nio-8080-exec-4] com.example.TP15.service.DemoService     : Traitement terminé avec succès
+2025-11-26T00:55:32.537+01:00  INFO 2792 --- [TP15] [http-nio-8080-exec-6] com.example.TP15.service.DemoService     : Démarrage du traitement des données
+2025-11-26T00:55:33.050+01:00  INFO 2792 --- [TP15] [http-nio-8080-exec-6] com.example.TP15.service.DemoService     : Traitement terminé avec succès
+2025-11-26T00:57:02.584+01:00  INFO 2792 --- [TP15] [http-nio-8080-exec-10] com.example.TP15.service.DemoService     : Démarrage du traitement des données
+2025-11-26T00:57:03.095+01:00  INFO 2792 --- [TP15] [http-nio-8080-exec-10] com.example.TP15.service.DemoService     : Traitement terminé avec succès
+2025-11-26T00:58:13.623+01:00  INFO 2792 --- [TP15] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-26T00:58:13.871+01:00  INFO 2792 --- [TP15] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-26T00:58:24.801+01:00  INFO 20076 --- [TP15] [main] com.example.TP15.Tp15Application         : Starting Tp15Application using Java 17.0.12 with PID 20076 (C:\Users\hp\IdeaProjects\Jakarta\TP15\target\classes started by Mohamed in C:\Users\hp\IdeaProjects\Jakarta\TP15)
+2025-11-26T00:58:24.807+01:00  INFO 20076 --- [TP15] [main] com.example.TP15.Tp15Application         : No active profile set, falling back to 1 default profile: "default"
+2025-11-26T00:58:25.905+01:00  INFO 20076 --- [TP15] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2025-11-26T00:58:25.918+01:00  INFO 20076 --- [TP15] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-26T00:58:25.919+01:00  INFO 20076 --- [TP15] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.14]
+2025-11-26T00:58:25.969+01:00  INFO 20076 --- [TP15] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1102 ms
+2025-11-26T00:58:26.542+01:00  INFO 20076 --- [TP15] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 14 endpoints beneath base path '/actuator'
+2025-11-26T00:58:26.612+01:00  INFO 20076 --- [TP15] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2025-11-26T00:58:26.619+01:00  INFO 20076 --- [TP15] [main] com.example.TP15.Tp15Application         : Started Tp15Application in 2.307 seconds (process running for 2.702)
+2025-11-26T00:58:29.025+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-26T00:58:29.025+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-26T00:58:29.027+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2025-11-26T00:58:29.062+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-1] com.example.TP15.service.DemoService     : Requête enregistrée dans Prometheus
+2025-11-26T00:58:29.062+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-1] com.example.TP15.service.DemoService     : Démarrage du traitement des données
+2025-11-26T00:58:29.570+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-1] com.example.TP15.service.DemoService     : Traitement terminé avec succès
+2025-11-26T00:58:30.316+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-2] com.example.TP15.service.DemoService     : Requête enregistrée dans Prometheus
+2025-11-26T00:58:30.316+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-2] com.example.TP15.service.DemoService     : Démarrage du traitement des données
+2025-11-26T00:58:30.824+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-2] com.example.TP15.service.DemoService     : Traitement terminé avec succès
+2025-11-26T00:58:31.046+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-7] com.example.TP15.service.DemoService     : Requête enregistrée dans Prometheus
+2025-11-26T00:58:31.047+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-7] com.example.TP15.service.DemoService     : Démarrage du traitement des données
+2025-11-26T00:58:31.556+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-7] com.example.TP15.service.DemoService     : Traitement terminé avec succès
+2025-11-26T00:58:51.135+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-9] com.example.TP15.service.DemoService     : Requête enregistrée dans Prometheus
+2025-11-26T00:58:51.135+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-9] com.example.TP15.service.DemoService     : Démarrage du traitement des données
+2025-11-26T00:58:51.641+01:00  INFO 20076 --- [TP15] [http-nio-8080-exec-9] com.example.TP15.service.DemoService     : Traitement terminé avec succès
+2025-11-26T00:59:37.898+01:00  INFO 20076 --- [TP15] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2025-11-26T00:59:38.168+01:00  INFO 20076 --- [TP15] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2025-11-26T00:59:57.081+01:00  INFO 5688 --- [TP15] [main] com.example.TP15.Tp15ApplicationTests    : Starting Tp15ApplicationTests using Java 17.0.12 with PID 5688 (started by Mohamed in C:\Users\hp\IdeaProjects\Jakarta\TP15)
+2025-11-26T00:59:57.086+01:00  INFO 5688 --- [TP15] [main] com.example.TP15.Tp15ApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2025-11-26T00:59:59.952+01:00  INFO 5688 --- [TP15] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 13 endpoints beneath base path '/actuator'
+2025-11-26T01:00:00.047+01:00  INFO 5688 --- [TP15] [main] com.example.TP15.Tp15ApplicationTests    : Started Tp15ApplicationTests in 3.431 seconds (process running for 4.998)

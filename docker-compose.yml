@@ -1,0 +1,36 @@
+# docker-compose.yml
+services:
+  # 1. APPLICATION SPRING BOOT (Fournisseur de métriques)
+  app:
+    build: . # Construit l'image depuis le Dockerfile local
+    image: spring-monitoring:1.0
+    container_name: spring-boot-app
+    ports:
+      - "8080:8080"
+
+  # 2. PROMETHEUS (Collecteur de métriques)
+  prometheus:
+    image: prom/prometheus
+    container_name: prometheus
+    volumes:
+      # Monte le fichier de configuration local
+      - ./prometheus.yml:/etc/prometheus/prometheus.yml 
+    ports:
+      - "9090:9090"
+    depends_on:
+      - app
+
+  # 3. GRAFANA (Visualisation)
+  grafana:
+    image: grafana/grafana
+    container_name: grafana
+    ports:
+      - "3000:3000"
+    volumes:
+      - grafana-data:/var/lib/grafana
+    depends_on:
+      - prometheus
+      
+# Volume persistant pour les données de Grafana
+volumes:
+  grafana-data:
